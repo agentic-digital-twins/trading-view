@@ -5,6 +5,8 @@ import { BrowserRouter, Routes, Route } from 'react-router'
 import './features/Counter/index.module.css'
 import Counter from './features/Counter/index'
 import DocumentList from './features/DocumentList'
+import SimpleChart from './features/SimpleChart/SimpleChartTest1'
+import SimpleChart2 from './features/SimpleChart/SimpleChartTest2'
 import { store } from './store'
 
 const App: React.FC = () => {
@@ -14,6 +16,8 @@ const App: React.FC = () => {
         <Routes>
           <Route path="/" element={<Counter />} />
           <Route path="/doclist" element={<DocumentList />} />
+          <Route path="/simple-chart-1" element={<SimpleChart />} />
+          <Route path="/simple-chart-2" element={<SimpleChart2 />} />
         </Routes>
       </BrowserRouter>
     </ReduxStoreProvider>
