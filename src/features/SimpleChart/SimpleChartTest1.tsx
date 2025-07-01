@@ -30,9 +30,8 @@ const SimpleChart: React.FC = (props) => {
 
   useEffect(() => {
     const handleResize = () => {
-      chart.applyOptions({ width: chartContainerRef.current.clientWidth })
+      chart.resize(window.innerWidth, window.innerHeight)
     }
-
     const chart = createChart(chartContainerRef.current, {
       layout: {
         background: { type: ColorType.Solid, color: backgroundColor },
