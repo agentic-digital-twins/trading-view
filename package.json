@@ -26,7 +26,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.8.2",
+    "@reduxjs/toolkit": "2.11.2",
     "clsx": "^2.1.1",
     "ky": "^1.8.1",
     "lightweight-charts": "^5.0.8",
